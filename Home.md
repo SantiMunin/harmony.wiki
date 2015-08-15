@@ -1,8 +1,8 @@
-Welcome to the harmony wiki!
+Welcome to Harmony's wiki!
 
-* Usage
+* [User manual](https://github.com/SantiMunin/harmony/wiki/User-manual)
+* [Specification language](https://github.com/SantiMunin/harmony/wiki/Specification-language)
 * Contributing
-  * Grammar specification
-  * Development workflow
-  * Harmony's pipeline
-  * Adding a new feature
+  * [Overall design](https://github.com/SantiMunin/harmony/wiki/Overall-design)
+  * [How to add a feature](https://github.com/SantiMunin/harmony/wiki/How-to-add-a-feature)
+  * [How to add a language](https://github.com/SantiMunin/harmony/wiki/How-to-add-a-language)
