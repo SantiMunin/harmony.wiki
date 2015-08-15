@@ -10,7 +10,7 @@ If one wants to implement a server in `Go`, she should create the `templates/ser
 
 Implementing the templates is not enough if the tool cannot provide a way of selecting the new output. For this reason, it is necessary to first add a function to [`OutputGenerator.hs`](https://github.com/SantiMunin/harmony/blob/master/src/Generation/OutputGenerator.hs) that contains generation related information for the new target:
 
-```
+```haskell
 generateGoServer :: GenerationFunction
 generateGoServer = 
   generateOutput (files, templates, fieldMapping) postOpFunc
@@ -35,7 +35,7 @@ generateGoServer =
 
 The `postOpFunc` can optionally be modified in order to apply any beautifier or postprocessing necessary:
 
-```
+```haskell
 postOpFunc :: String -> FilePath -> IO ()
 postOpFunc "go" = applyGoPostProcessing
 ...
@@ -44,7 +44,7 @@ postOpFunc _ = \_ -> return ()
 
 With this, the developer only needs to map a flag value to the generation function in [`harmony-commandline/Main.hs`](https://github.com/SantiMunin/harmony/blob/master/harmony-commandline/Main.hs):
 
-```
+```haskell
 parseClient, parseServer :: Maybe String -> OG.GenerationFunction
 ...
 parseServer (Just "js") = OG.generateJSServer
