@@ -1,5 +1,5 @@
 - [[User manual]]
-- [[Specification language's grammar]]
+- [[Specification language]]
 
 Contributing
   - [[design]]
