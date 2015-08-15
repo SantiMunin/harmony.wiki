@@ -2,6 +2,6 @@
 - [[Specification language]]
 
 Contributing
-  - [[design]]
-  - [[add-feature]]
-  - [[add-language]]
+  - [[Overall design]]
+  - [[How to add a feature]]
+  - [[How to add a language]]
