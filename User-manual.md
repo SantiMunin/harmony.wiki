@@ -22,7 +22,7 @@ Usage: harmony [OPTION...] input_file
   -o[OUTPUT_DIR]  --output_dir[=OUTPUT_DIR]  Output path
 ```
 
-The first step is to write the desired web service specification using the language explained in (TODO cite grammar section) and save it to a `input.hmy` file. Afterwards, one should think about the desired output (`-cpython`, `-cjava` for Python and Java clients respectively and `-sjs` for the Javascript server).
+The first step is to write the desired web service specification using the language explained in the [Specification language section](https://github.com/SantiMunin/harmony/wiki/Specification-language) and save it to a `input.hmy` file. Afterwards, one should think about the desired output (`-cpython`, `-cjava` for Python and Java clients respectively and `-sjs` for the Javascript server).
 
 As an example, if one needs the Javascript server and Python client and tests, she would execute `harmony -sjs -cpython input.hmy`. The screen should show something similar to the following code:
 
