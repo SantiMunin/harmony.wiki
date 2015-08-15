@@ -66,7 +66,7 @@ The dependencies for creating and deploying the server are the following:
 
   + `Node.js` and `npm`.
   + `MongoDB`
-  + `js-beautifier`} (code beautifier used in the generation, optional).
+  + `js-beautifier` (code beautifier used in the generation, optional).
 
 After executing `harmony -sjs examples/good/tasks.hmy` and `tree harmony_output`:
 
