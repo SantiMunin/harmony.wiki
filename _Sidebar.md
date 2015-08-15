@@ -1,9 +1,6 @@
-[[home]]
-
-[[User manual]]
-
+- [[User manual]]
+- [[Specification language's grammar]]
 Contributing
   - [[design]]
-  - [[grammar]]
   - [[add-feature]]
   - [[add-language]]
