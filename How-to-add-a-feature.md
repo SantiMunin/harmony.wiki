@@ -141,7 +141,7 @@ data Schema = Schema { schemaName  :: String
                      , keyField    :: String
                      , schemaVars  :: [SchemaVar] } 
                      deriving (Show, Data, Typeable)
-```haskell
+```
 
 After this change, one should also modify [`ServiceGenerator.hs`](https://github.com/SantiMunin/harmony/blob/master/src/Generation/ServiceGenerator.hs) to set this field.
 
