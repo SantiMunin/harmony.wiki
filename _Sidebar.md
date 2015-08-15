@@ -1,6 +1,6 @@
 [[home]]
 
-[[usage]]
+[[User manual]]
 
 Contributing
   - [[design]]
