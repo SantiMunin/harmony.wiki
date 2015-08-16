@@ -9,7 +9,7 @@ The only requirement for installing Harmony is to have the Haskell platform inst
 
 ### From Hackage
 
-Harmony is available on [Hackage](https://hackage.haskell.org/package/harmony), that means that just running `cabal install harmony` should install the latest estable version.
+Harmony is available on [Hackage](https://hackage.haskell.org/package/harmony), that means that just running `cabal install harmony` should install the latest stable version.
 
 ### From source code
   1. `git clone https://github.com/SantiMunin/harmony`
