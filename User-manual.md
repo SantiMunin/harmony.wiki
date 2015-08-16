@@ -2,12 +2,18 @@ Harmony's usage is simple. This section will explain how to install and use it, 
 
 ## Installation
 
-The only requirement for installing Harmony is to have the Haskell platform installed in the machine (this means having `GHC`, `Cabal`, `Alex`, `Happy`) and the `BNFC` package. `git` is useful too in order to get the source code. Steps:
+The only requirement for installing Harmony is to have the Haskell platform installed in the machine (this means having `GHC`, `Cabal`, `Alex`, `Happy`) and the `BNFC` package. `git` is useful too in order to get the source code.
 
   1. Go to [Haskell platform](https://www.haskell.org/platform), download and execute the installer.
   2. `cabal install bnfc`.
-  3. `git clone https://github.com/SantiMunin/harmony`
-  4. `cd harmony && cabal install`
+
+### From Hackage
+
+Harmony is available on [Hackage](https://hackage.haskell.org/package/harmony), that means that just running `cabal install harmony` should install the latest estable version.
+
+### From source code
+  1. `git clone https://github.com/SantiMunin/harmony`
+  2. `cd harmony && cabal install`
 
 After executing the steps above, a `harmony` executable should be available (otherwise the user should check the path variable).
 
