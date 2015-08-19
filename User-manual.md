@@ -2,6 +2,8 @@ Harmony's usage is simple. This section will explain how to install and use it, 
 
 ## Installation
 
+**NOTE**: It is recommended to run `cabal sandbox init` before any other `cabal install` command in order to have an isolated environment and collisions with other projects that may require different versions.
+
 The only requirement for installing Harmony is to have the Haskell platform installed in the machine (this means having `GHC`, `Cabal`, `Alex`, `Happy`) and the `BNFC` package. `git` is useful too in order to get the source code.
 
   1. Go to [Haskell platform](https://www.haskell.org/platform), download and execute the installer.
