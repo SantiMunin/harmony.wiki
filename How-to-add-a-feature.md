@@ -212,7 +212,7 @@ As an example, for the server, we have to modify `templates/server/js/server.js`
 
 At this point the process is almost finished, but the developer still needs to follow the testing process and to write tests for the new functionality.
 
-### Testing the changes}
+### Testing the changes
 
 The process is quite simple and automated:
 
