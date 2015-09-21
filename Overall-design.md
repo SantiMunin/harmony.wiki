@@ -10,7 +10,7 @@ The internal architecture of Harmony follows the [pipeline pattern](https://en.w
 ![Pipeline schematic](https://raw.githubusercontent.com/SantiMunin/harmony/master/img/wiki/pipeline.png)
 ### ApiSpec record
 ![ApiSpec record](
-https://raw.githubusercontent.com/SantiMunin/harmony/master/wiki/imgs/apispec.png)
+https://raw.githubusercontent.com/SantiMunin/harmony/master/img/wiki/apispec.png)
 ### Service record
 ![Service record](
-https://raw.githubusercontent.com/SantiMunin/harmony/master/wiki/imgs/service.png)
+https://raw.githubusercontent.com/SantiMunin/harmony/master/img/wiki/service.png)
