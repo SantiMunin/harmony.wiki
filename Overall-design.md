@@ -7,7 +7,7 @@ The internal architecture of Harmony follows the [pipeline pattern](https://en.w
   + **Output generator**: takes a Service record and a set of templates (and regular files) and compiles the templates to generate the final output. It also
 
 ### Pipeline schematic
-![Pipeline schematic](https://raw.githubusercontent.com/SantiMunin/harmony/master/wiki/imgs/pipeline.png)
+![Pipeline schematic](https://raw.githubusercontent.com/SantiMunin/harmony/master/img/wiki/pipeline.png)
 ### ApiSpec record
 ![ApiSpec record](
 https://raw.githubusercontent.com/SantiMunin/harmony/master/wiki/imgs/apispec.png)
